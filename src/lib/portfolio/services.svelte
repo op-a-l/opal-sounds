@@ -16,7 +16,7 @@
 	</p>
 
 	<ul>
-		<li>custom presets, samples, IR, watvetables</li>
+		<li>custom presets, samples, IR, wavetables</li>
 		<li>demo tracks for audio tools</li>
 		<li>music production</li>
 	</ul>

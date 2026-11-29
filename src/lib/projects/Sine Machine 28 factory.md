@@ -1,6 +1,6 @@
 ---
 title: Sine Machine - Factory presets
-date: dec-2026
+date: 2026-12
 client: Melatonin
 credits:
 tags:

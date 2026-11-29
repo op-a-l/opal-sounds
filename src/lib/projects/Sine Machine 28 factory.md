@@ -5,7 +5,7 @@ client: Melatonin
 credits:
 tags:
   - Sound Design
-  - Additice
+  - Additive
 audio:
 video: "https://m.youtube.com/watch?v=TfrYRFNggg8&pp=ygUXc2luZSBtYWNoaW5lIGNvbG9yIGJhc3PSBwkJEAgBhyohjO8%3D"
 description: 'Nice colorful presets for the coming version of sine machine'

@@ -13,4 +13,4 @@ description: 'Nice colorful presets for the coming version of sine machine'
 
 Sine Machine is an additive synthesizer that can do many things others can't. Is pretty impressive. 
 
-The thing I liked the most is the fact [presets are .JSON files](https://melatonin.dev/manuals/sine-machine/presets/user-presets-are-just-files/) and can be tweaked to make very complex sounds. This plus the incredible engine of Sine Machine made me want to do some color bass oriented patches. Sudara liked them, asked me to do more and now they come with Sine Machine. Hope you'll like them.
+The thing I liked the most is the fact <a href = "https://melatonin.dev/manuals/sine-machine/presets/user-presets-are-just-files/" target = "_blank">presets are .JSON files</a> and can be tweaked to make very complex sounds. This plus the incredible engine of Sine Machine made me want to do some color bass oriented patches. Sudara liked them, asked me to do more and now they come with Sine Machine. Hope you'll like them.
